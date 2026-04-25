@@ -1,4 +1,4 @@
-# 学海奇谭 Android 项目
+# 卷王养成记 Android 项目
 
 这是一个纯原生 Android 工程，使用 Java + XML 开发，最低支持 Android 7.0（API 24）。项目已经切换到 `com.xuehai.app` 包名，并可通过 Gradle 正常构建 Debug 包。
 
