@@ -1,0 +1,45 @@
+<resources>
+    <!-- Minimalist Palette -->
+    <color name="bg">#F7F8FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="card">#FFFFFF</color>
+    
+    <!-- Deep clean grays/blacks for a sophisticated look -->
+    <color name="primary">#2D3748</color>
+    <color name="accent">#4299E1</color>
+    
+    <color name="text_primary">#1A202C</color>
+    <color name="text_secondary">#718096</color>
+    <color name="text_hint">#A0AEC0</color>
+    
+    <color name="white">#FFFFFF</color>
+    <color name="border">#E2E8F0</color>
+    
+    <color name="reward_green">#48BB78</color>
+    <color name="punish_red">#F56565</color>
+    
+    <!-- Pastel but distinct rarity colors -->
+    <color name="n_color">#A0AEC0</color>
+    <color name="r_color">#63B3ED</color>
+    <color name="sr_color">#B794F4</color>
+    <color name="ssr_color">#ECC94B</color>
+    <color name="sss_start">#F687B3</color>
+    <color name="sss_end">#9F7AEA</color>
+    
+    <color name="tree_bg">#FFFAF0</color>
+    <color name="tree_button">#DD6B20</color>
+    
+    <!-- Minimalist Mood Colors -->
+    <color name="mood_happy">#F6E05E</color>
+    <color name="mood_sad">#90CDF4</color>
+    <color name="mood_anxious">#FEB2B2</color>
+    <color name="mood_calm">#9AE6B4</color>
+    <color name="mood_angry">#FC8181</color>
+    <color name="mood_confused">#D6BCFA</color>
+    <color name="mood_touched">#FBB6CE</color>
+    <color name="mood_lonely">#E2E8F0</color>
+    
+    <color name="bottom_nav_selected">#2D3748</color>
+    <color name="bottom_nav_unselected">#CBD5E0</color>
+</resources>

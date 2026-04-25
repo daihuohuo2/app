@@ -1,0 +1,71 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "android: doctor",
+      "type": "shell",
+      "command": ".\\scripts\\android-doctor.ps1",
+      "args": [],
+      "problemMatcher": []
+    },
+    {
+      "label": "android: assembleDebug",
+      "type": "shell",
+      "command": ".\\gradlew.bat",
+      "args": ["assembleDebug"],
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "android: installDebug",
+      "type": "shell",
+      "command": ".\\gradlew.bat",
+      "args": ["installDebug"],
+      "problemMatcher": []
+    },
+    {
+      "label": "android: adb devices",
+      "type": "shell",
+      "command": "C:\\Users\\20694\\AppData\\Local\\Android\\Sdk\\platform-tools\\adb.exe",
+      "args": ["devices"],
+      "problemMatcher": []
+    },
+    {
+      "label": "android: logcat",
+      "type": "shell",
+      "command": ".\\scripts\\logcat-xuehai.ps1",
+      "args": [],
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "android: devInstall",
+      "type": "shell",
+      "command": ".\\scripts\\dev-install.ps1",
+      "args": [],
+      "problemMatcher": []
+    },
+    {
+      "label": "android: launch app",
+      "type": "shell",
+      "command": "C:\\Users\\20694\\AppData\\Local\\Android\\Sdk\\platform-tools\\adb.exe",
+      "args": ["shell", "am", "start", "-n", "com.xuehai.app/.SplashActivity"],
+      "problemMatcher": []
+    },
+    {
+      "label": "android: start avd",
+      "type": "shell",
+      "command": ".\\scripts\\start-avd.ps1",
+      "args": [],
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "android: clean",
+      "type": "shell",
+      "command": ".\\gradlew.bat",
+      "args": ["clean"],
+      "problemMatcher": []
+    }
+  ]
+}

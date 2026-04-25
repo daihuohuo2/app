@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="240dp"
+    android:height="320dp"
+    android:viewportWidth="240"
+    android:viewportHeight="320">
+
+    <path
+        android:pathData="M0,0 h240 v320 h-240 z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startY="0"
+                android:startX="0"
+                android:endY="320"
+                android:endX="240"
+                android:type="linear">
+                <item android:offset="0" android:color="#FCE4EC" />
+                <item android:offset="1" android:color="#D53F8C" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Abstract minimal geometry based on ID -->
+    <!-- Just some nice abstract shapes superimposed -->
+    <path
+        android:fillColor="#33FFFFFF"
+        android:pathData="M130,160 A105,105 0 1,1 131,160 z" />
+    
+    <path
+        android:fillColor="#1A000000"
+        android:pathData="M30,200 A112,112 0 1,1 31,200 z" />
+</vector>
